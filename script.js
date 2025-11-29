@@ -1,0 +1,117 @@
+// Mobile Menu Logic
+const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+const closeNavBtn = document.getElementById('closeNav');
+const mobileNavOverlay = document.getElementById('mobileNavOverlay');
+const mobileLinks = document.querySelectorAll('.mobile-link');
+
+function toggleMobileMenu() {
+    mobileNavOverlay.classList.toggle('active');
+    document.body.style.overflow = mobileNavOverlay.classList.contains('active') ? 'hidden' : '';
+}
+
+if (mobileMenuBtn) {
+    mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+}
+
+if (closeNavBtn) {
+    closeNavBtn.addEventListener('click', toggleMobileMenu);
+}
+
+// Close menu when clicking a link
+mobileLinks.forEach(link => {
+    link.addEventListener('click', () => {
+        toggleMobileMenu();
+    });
+});
+
+// Close menu when clicking outside content
+mobileNavOverlay.addEventListener('click', (e) => {
+    if (e.target === mobileNavOverlay) {
+        toggleMobileMenu();
+    }
+});
+
+// Smooth Scroll for all anchor links
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const targetId = this.getAttribute('href');
+        const targetSection = document.querySelector(targetId);
+
+        if (targetSection) {
+            targetSection.scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+            });
+        }
+    });
+});
+
+// Navbar Scroll Effect
+const navbar = document.getElementById('navbar');
+let lastScroll = 0;
+
+window.addEventListener('scroll', () => {
+    const currentScroll = window.pageYOffset;
+
+    if (currentScroll > 50) {
+        navbar.style.background = 'rgba(15, 23, 42, 0.95)';
+        navbar.style.boxShadow = '0 4px 20px rgba(0,0,0,0.1)';
+    } else {
+        navbar.style.background = 'rgba(15, 23, 42, 0.8)';
+        navbar.style.boxShadow = 'none';
+    }
+
+    lastScroll = currentScroll;
+});
+
+// Intersection Observer for Animations
+const observerOptions = {
+    threshold: 0.1,
+    rootMargin: '0px 0px -50px 0px'
+};
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+        }
+    });
+}, observerOptions);
+
+// Elements to animate
+const animateElements = document.querySelectorAll(
+    '.glass-card, .type-card, .conc-card, .property-card, .formula-category, .important-card, .azeotrope-card, .case-item, .app-card'
+);
+
+animateElements.forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(30px)';
+    el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+    observer.observe(el);
+});
+
+// Copy Formula Feature
+document.querySelectorAll('.formula-box code, .equations-list code').forEach(code => {
+    code.style.cursor = 'pointer';
+    code.title = 'Click to copy';
+
+    code.addEventListener('click', function () {
+        const text = this.textContent;
+        navigator.clipboard.writeText(text).then(() => {
+            const originalText = this.textContent;
+            const originalColor = this.style.color;
+
+            this.textContent = '✓ Copied!';
+            this.style.color = '#06b6d4'; // Accent color
+
+            setTimeout(() => {
+                this.textContent = originalText;
+                this.style.color = originalColor;
+            }, 1500);
+        });
+    });
+});
+
+console.log('Solutions Chemistry - Interactive features loaded! 🧪');
