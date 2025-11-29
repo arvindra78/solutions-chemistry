@@ -65,10 +65,14 @@ window.addEventListener('scroll', () => {
     const currentScroll = window.pageYOffset;
 
     if (currentScroll > 50) {
-        navElement.style.background = 'rgba(15, 23, 42, 0.95)';
-        navElement.style.boxShadow = '0 4px 20px rgba(0,0,0,0.1)';
+        navElement.style.background = 'rgba(15, 23, 42, 0.3)';
+        navElement.style.backdropFilter = 'blur(10px)';
+        navElement.style.webkitBackdropFilter = 'blur(10px)';
+        navElement.style.boxShadow = '0 2px 10px rgba(0,0,0,0.05)';
     } else {
-        navElement.style.background = 'rgba(15, 23, 42, 0.8)';
+        navElement.style.background = 'transparent';
+        navElement.style.backdropFilter = 'none';
+        navElement.style.webkitBackdropFilter = 'none';
         navElement.style.boxShadow = 'none';
     }
 
