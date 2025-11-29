@@ -554,6 +554,201 @@ p {
         flex-direction: column;
     }
 
+}
+
+/* Henry's Law */
+.law-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.highlight-card {
+    border-left: 4px solid var(--accent);
+}
+
+.applications-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 3rem;
+}
+
+.app-card {
+    background: rgba(255, 255, 255, 0.03);
+    padding: 1.5rem;
+    border-radius: 1rem;
+    border: 1px solid var(--glass-border);
+}
+
+/* Comparison Table */
+.comparison-table-wrapper,
+.table-container {
+    overflow-x: auto;
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+.comparison-table th,
+.comparison-table td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.comparison-table th {
+    color: var(--primary);
+}
+
+/* Azeotropes */
+.azeotrope-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.azeotrope-card {
+    padding: 2rem;
+    border-radius: 1.5rem;
+    background: var(--bg-card);
+    border: 1px solid var(--glass-border);
+}
+
+.min-boiling {
+    border-top: 4px solid var(--secondary);
+}
+
+.max-boiling {
+    border-top: 4px solid var(--accent);
+}
+
+/* Abnormal Mass */
+.abnormal-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.cases-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin: 3rem 0;
+}
+
+.case-item {
+    background: rgba(255, 255, 255, 0.03);
+    padding: 1.5rem;
+    border-radius: 1rem;
+    text-align: center;
+}
+
+.result {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--primary);
+    margin: 1rem 0;
+}
+
+.modified-formulas {
+    background: var(--bg-card);
+    padding: 2rem;
+    border-radius: 1.5rem;
+    border: 1px solid var(--glass-border);
+}
+
+.equations-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+    margin-top: 1.5rem;
+}
+
+.equations-list code {
+    background: rgba(139, 92, 246, 0.1);
+    padding: 1rem;
+    border-radius: 0.5rem;
+    font-family: 'JetBrains Mono', monospace;
+    color: var(--accent);
+}
+
+/* Footer */
+.footer {
+    background: var(--bg-secondary);
+    padding: 4rem 0 2rem;
+    border-top: 1px solid var(--glass-border);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.footer-links {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    color: var(--text-secondary);
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: var(--primary);
+}
+
+.footer-bottom {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.875rem;
+}
+
+/* Utilities */
+.formula-box {
+    background: rgba(0, 0, 0, 0.2);
+    padding: 1rem;
+    border-radius: 0.5rem;
+    margin: 1rem 0;
+    text-align: center;
+    font-family: 'JetBrains Mono', monospace;
+    color: var(--accent);
+}
+
+.feature-list li,
+.deviation-card ul li {
+    list-style: none;
+    margin-bottom: 0.5rem;
+    padding-left: 1.5rem;
+    position: relative;
+}
+
+.feature-list li::before,
+.deviation-card ul li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--primary);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 480px) {
+    .container {
+        padding: 0 1rem;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+    }
+
     .btn {
         width: 100%;
         text-align: center;
@@ -561,5 +756,70 @@ p {
 
     .equations-list {
         flex-direction: column;
+    }
+}
+
+/* Language Toggle Button */
+.lang-btn {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: var(--text-primary);
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    margin-right: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 48px;
+}
+
+.lang-btn:hover {
+    background: rgba(6, 182, 212, 0.2);
+    border-color: var(--primary);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(6, 182, 212, 0.2);
+}
+
+.lang-btn:active {
+    transform: translateY(0);
+}
+
+/* Ensure navbar items align correctly */
+.nav-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 0;
+    position: relative;
+    /* Changed from fixed to relative/absolute based on context, but keeping original flow */
+    /* Note: Original CSS didn't have specific .nav-top styles other than being in container. 
+       If I make it flex, it might break existing layout if it wasn't flex.
+       Looking at HTML: <nav class="nav-top">...<ul>...</ul></nav>
+       Original CSS: .nav-links { display: flex; ... }
+       So nav-top likely relied on default block or flex behavior.
+       I'll keep display: flex to align the button and brand.
+    */
+}
+
+/* Adjust nav-brand to not take full width if it was flex-grow */
+.nav-brand {
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: var(--text-primary);
+    margin-right: auto;
+    /* Pushes everything else to the right */
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+    .lang-btn {
+        margin-right: 0.5rem;
+        padding: 0.4rem 0.8rem;
+        font-size: 0.9rem;
     }
 }

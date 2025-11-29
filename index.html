@@ -21,14 +21,14 @@
         <div class="mobile-nav-content">
             <button class="close-nav" id="closeNav">&times;</button>
             <ul class="mobile-nav-links">
-                <li><a href="#introduction" class="mobile-link">Intro</a></li>
-                <li><a href="#solubility" class="mobile-link">Solubility</a></li>
-                <li><a href="#concentration" class="mobile-link">Concentration</a></li>
-                <li><a href="#raoult" class="mobile-link">Raoult's Law</a></li>
-                <li><a href="#colligative" class="mobile-link">Colligative</a></li>
-                <li><a href="#formulas" class="mobile-link">Formulas</a></li>
-                <li><a href="#questions" class="mobile-link">Q&A</a></li>
-                <li><a href="#summary" class="mobile-link">Summary</a></li>
+                <li><a href="#introduction" class="mobile-link" data-i18n="nav.intro">Intro</a></li>
+                <li><a href="#solubility" class="mobile-link" data-i18n="nav.solubility">Solubility</a></li>
+                <li><a href="#concentration" class="mobile-link" data-i18n="nav.concentration">Concentration</a></li>
+                <li><a href="#raoult" class="mobile-link" data-i18n="nav.raoult">Raoult's Law</a></li>
+                <li><a href="#colligative" class="mobile-link" data-i18n="nav.colligative">Colligative</a></li>
+                <li><a href="#formulas" class="mobile-link" data-i18n="nav.formulas">Formulas</a></li>
+                <li><a href="#questions" class="mobile-link" data-i18n="nav.qa">Q&A</a></li>
+                <li><a href="#summary" class="mobile-link" data-i18n="nav.summary">Summary</a></li>
             </ul>
         </div>
     </div>
@@ -43,27 +43,31 @@
         <div class="container">
             <nav class="nav-top">
                 <div class="nav-brand">Solutions</div>
+                <button id="langToggle" class="lang-btn" aria-label="Switch Language">
+                    <span class="lang-text">HI</span>
+                </button>
                 <button class="mobile-menu-btn" id="mobileMenuBtn">
                     <span></span>
                     <span></span>
                     <span></span>
                 </button>
                 <ul class="nav-links desktop-only">
-                    <li><a href="#solubility">Solubility</a></li>
-                    <li><a href="#concentration">Concentration</a></li>
-                    <li><a href="#raoult">Raoult's Law</a></li>
-                    <li><a href="#colligative">Colligative</a></li>
-                    <li><a href="#formulas">Formulas</a></li>
+                    <li><a href="#solubility" data-i18n="nav.solubility">Solubility</a></li>
+                    <li><a href="#concentration" data-i18n="nav.concentration">Concentration</a></li>
+                    <li><a href="#raoult" data-i18n="nav.raoult">Raoult's Law</a></li>
+                    <li><a href="#colligative" data-i18n="nav.colligative">Colligative</a></li>
+                    <li><a href="#formulas" data-i18n="nav.formulas">Formulas</a></li>
                 </ul>
             </nav>
             <div class="hero-content">
-                <div class="badge">Class 12th Chemistry</div>
-                <h1 class="hero-title">Mastering Solutions</h1>
-                <p class="hero-subtitle">A comprehensive guide to the molecular world of mixtures, from Henry's Law to
+                <div class="badge" data-i18n="hero.badge">Class 12th Chemistry</div>
+                <h1 class="hero-title" data-i18n="hero.title">Mastering Solutions</h1>
+                <p class="hero-subtitle" data-i18n="hero.subtitle">A comprehensive guide to the molecular world of
+                    mixtures, from Henry's Law to
                     Van't Hoff Factor.</p>
                 <div class="hero-actions">
-                    <a href="#introduction" class="btn btn-primary">Start Learning</a>
-                    <a href="#formulas" class="btn btn-secondary">View Formulas</a>
+                    <a href="#introduction" class="btn btn-primary" data-i18n="hero.start">Start Learning</a>
+                    <a href="#formulas" class="btn btn-secondary" data-i18n="hero.view_formulas">View Formulas</a>
                 </div>
             </div>
         </div>
@@ -76,66 +80,69 @@
             <div class="container">
                 <div class="section-header">
                     <span class="section-number">01</span>
-                    <h2 class="section-title">Introduction</h2>
+                    <h2 class="section-title" data-i18n="intro.title">Introduction</h2>
                 </div>
                 <div class="content-grid">
                     <div class="content-card glass-card">
                         <div class="card-icon">🧪</div>
-                        <h3>What is a Solution?</h3>
-                        <p>A homogeneous mixture of two or more substances (Solute + Solvent).</p>
+                        <h3 data-i18n="intro.what_is_solution">What is a Solution?</h3>
+                        <p data-i18n="intro.solution_def">A homogeneous mixture of two or more substances (Solute +
+                            Solvent).</p>
                     </div>
                     <div class="content-card glass-card">
                         <div class="card-icon">🔍</div>
-                        <h3>Components</h3>
+                        <h3 data-i18n="intro.components">Components</h3>
                         <ul class="feature-list">
-                            <li><strong>Solute:</strong> Present in smaller amount.</li>
-                            <li><strong>Solvent:</strong> Present in larger amount.</li>
+                            <li><strong data-i18n="intro.solute">Solute:</strong> <span
+                                    data-i18n="intro.solute_desc">Present in smaller amount.</span></li>
+                            <li><strong data-i18n="intro.solvent">Solvent:</strong> <span
+                                    data-i18n="intro.solvent_desc">Present in larger amount.</span></li>
                         </ul>
                     </div>
                 </div>
 
                 <!-- Types of Solutions Table -->
                 <div class="table-container glass-card" style="margin-top: 3rem;">
-                    <h3>Types of Solutions (Based on State)</h3>
+                    <h3 data-i18n="intro.types_title">Types of Solutions (Based on State)</h3>
                     <table class="comparison-table">
                         <thead>
                             <tr>
-                                <th>Type</th>
-                                <th>Solute</th>
-                                <th>Solvent</th>
-                                <th>Examples</th>
+                                <th data-i18n="table.type">Type</th>
+                                <th data-i18n="table.solute">Solute</th>
+                                <th data-i18n="table.solvent">Solvent</th>
+                                <th data-i18n="table.examples">Examples</th>
                             </tr>
                         </thead>
                         <tbody>
                             <tr>
-                                <td>Gas in Gas</td>
-                                <td>Gas</td>
-                                <td>Gas</td>
-                                <td>Air (O₂ + N₂)</td>
+                                <td data-i18n="table.gas_gas">Gas in Gas</td>
+                                <td data-i18n="table.solute">Gas</td>
+                                <td data-i18n="table.solvent">Gas</td>
+                                <td data-i18n="table.air">Air (O₂ + N₂)</td>
                             </tr>
                             <tr>
-                                <td>Gas in Liquid</td>
-                                <td>Gas</td>
-                                <td>Liquid</td>
-                                <td>Aerated drinks (CO₂ in water)</td>
+                                <td data-i18n="table.gas_liquid">Gas in Liquid</td>
+                                <td data-i18n="table.solute">Gas</td>
+                                <td data-i18n="table.solvent">Liquid</td>
+                                <td data-i18n="table.aerated">Aerated drinks (CO₂ in water)</td>
                             </tr>
                             <tr>
-                                <td>Liquid in Liquid</td>
-                                <td>Liquid</td>
-                                <td>Liquid</td>
-                                <td>Alcohol in water</td>
+                                <td data-i18n="table.liquid_liquid">Liquid in Liquid</td>
+                                <td data-i18n="table.solvent">Liquid</td>
+                                <td data-i18n="table.solvent">Liquid</td>
+                                <td data-i18n="table.alcohol">Alcohol in water</td>
                             </tr>
                             <tr>
-                                <td>Solid in Liquid</td>
-                                <td>Solid</td>
-                                <td>Liquid</td>
-                                <td>Salt/Sugar in water</td>
+                                <td data-i18n="table.solid_liquid">Solid in Liquid</td>
+                                <td data-i18n="table.solute">Solid</td>
+                                <td data-i18n="table.solvent">Liquid</td>
+                                <td data-i18n="table.salt_water">Salt/Sugar in water</td>
                             </tr>
                             <tr>
-                                <td>Solid in Solid</td>
-                                <td>Solid</td>
-                                <td>Solid</td>
-                                <td>Alloys (Brass, Bronze)</td>
+                                <td data-i18n="table.solid_solid">Solid in Solid</td>
+                                <td data-i18n="table.solute">Solid</td>
+                                <td data-i18n="table.solvent">Solid</td>
+                                <td data-i18n="table.alloys">Alloys (Brass, Bronze)</td>
                             </tr>
                         </tbody>
                     </table>
@@ -148,23 +155,30 @@
             <div class="container">
                 <div class="section-header">
                     <span class="section-number">02</span>
-                    <h2 class="section-title">Solubility</h2>
-                    <p class="section-intro">Max amount of solute that dissolves in a solvent at a given T.</p>
+                    <h2 class="section-title" data-i18n="solubility.title">Solubility</h2>
+                    <p class="section-intro" data-i18n="solubility.intro">Max amount of solute that dissolves in a
+                        solvent at a given T.</p>
                 </div>
 
                 <div class="solubility-grid content-grid">
                     <div class="solubility-card glass-card">
-                        <h3>Solids in Liquids</h3>
+                        <h3 data-i18n="solubility.solids_liquids">Solids in Liquids</h3>
                         <ul class="feature-list">
-                            <li><strong>Temp Effect:</strong> Generally increases with Temp (endothermic).</li>
-                            <li><strong>Pressure Effect:</strong> No significant effect.</li>
+                            <li><strong data-i18n="solubility.temp_effect">Temp Effect:</strong> <span
+                                    data-i18n="solubility.temp_effect_desc">Generally increases with Temp
+                                    (endothermic).</span></li>
+                            <li><strong data-i18n="solubility.pressure_effect">Pressure Effect:</strong> <span
+                                    data-i18n="solubility.pressure_effect_desc">No significant effect.</span></li>
                         </ul>
                     </div>
                     <div class="solubility-card glass-card">
-                        <h3>Gases in Liquids</h3>
+                        <h3 data-i18n="solubility.gases_liquids">Gases in Liquids</h3>
                         <ul class="feature-list">
-                            <li><strong>Temp Effect:</strong> Decreases with Temp (gas escapes).</li>
-                            <li><strong>Pressure Effect:</strong> Increases with Pressure (Henry's Law).</li>
+                            <li><strong data-i18n="solubility.temp_effect">Temp Effect:</strong> <span
+                                    data-i18n="solubility.gas_temp_desc">Decreases with Temp (gas escapes).</span></li>
+                            <li><strong data-i18n="solubility.pressure_effect">Pressure Effect:</strong> <span
+                                    data-i18n="solubility.gas_pressure_desc">Increases with Pressure (Henry's
+                                    Law).</span></li>
                         </ul>
                     </div>
                 </div>
@@ -172,26 +186,27 @@
                 <!-- Henry's Law (Moved here) -->
                 <div class="law-content" style="margin-top: 4rem;">
                     <div class="law-card glass-card highlight-card">
-                        <h3>Henry's Law</h3>
-                        <p class="law-statement">"The partial pressure of the gas in vapour phase (p) is proportional to
+                        <h3 data-i18n="henry.title">Henry's Law</h3>
+                        <p class="law-statement" data-i18n="henry.statement">"The partial pressure of the gas in vapour
+                            phase (p) is proportional to
                             the mole fraction of the gas (x) in the solution."</p>
                         <div class="formula-box">
                             <code>p = K_H × x</code>
                         </div>
-                        <p class="note">Higher K_H = Lower Solubility.</p>
+                        <p class="note" data-i18n="henry.note">Higher K_H = Lower Solubility.</p>
                     </div>
                     <div class="applications-grid">
                         <div class="app-card">
-                            <h4>🥤 Soda Bottles</h4>
-                            <p>Sealed under high pressure to increase CO₂ solubility.</p>
+                            <h4 data-i18n="app.soda">🥤 Soda Bottles</h4>
+                            <p data-i18n="app.soda_desc">Sealed under high pressure to increase CO₂ solubility.</p>
                         </div>
                         <div class="app-card">
-                            <h4>🤿 Scuba Diving</h4>
-                            <p>Tanks diluted with He to avoid "Bends".</p>
+                            <h4 data-i18n="app.scuba">🤿 Scuba Diving</h4>
+                            <p data-i18n="app.scuba_desc">Tanks diluted with He to avoid "Bends".</p>
                         </div>
                         <div class="app-card">
-                            <h4>🏔️ High Altitude</h4>
-                            <p>Low O₂ pressure leads to Anoxia.</p>
+                            <h4 data-i18n="app.altitude">🏔️ High Altitude</h4>
+                            <p data-i18n="app.altitude_desc">Low O₂ pressure leads to Anoxia.</p>
                         </div>
                     </div>
                 </div>
@@ -203,48 +218,48 @@
             <div class="container">
                 <div class="section-header">
                     <span class="section-number">03</span>
-                    <h2 class="section-title">Concentration Terms</h2>
+                    <h2 class="section-title" data-i18n="conc.title">Concentration Terms</h2>
                 </div>
                 <div class="concentration-grid">
                     <div class="conc-card">
-                        <h3>Molarity (M)</h3>
+                        <h3 data-i18n="conc.molarity">Molarity (M)</h3>
                         <div class="formula-box"><code>M = n / V(L)</code></div>
-                        <p>Moles/L. 🌡️ Temp Dependent.</p>
+                        <p data-i18n="conc.molarity_desc">Moles/L. 🌡️ Temp Dependent.</p>
                     </div>
                     <div class="conc-card">
-                        <h3>Molality (m)</h3>
+                        <h3 data-i18n="conc.molality">Molality (m)</h3>
                         <div class="formula-box"><code>m = n / W(kg)</code></div>
-                        <p>Moles/kg Solvent. ✅ Temp Independent.</p>
+                        <p data-i18n="conc.molality_desc">Moles/kg Solvent. ✅ Temp Independent.</p>
                     </div>
                     <div class="conc-card">
-                        <h3>Mole Fraction (χ)</h3>
+                        <h3 data-i18n="conc.mole_fraction">Mole Fraction (χ)</h3>
                         <div class="formula-box"><code>χ_A = n_A / n_total</code></div>
-                        <p>Unitless ratio. Sum = 1.</p>
+                        <p data-i18n="conc.mole_fraction_desc">Unitless ratio. Sum = 1.</p>
                     </div>
                     <div class="conc-card">
-                        <h3>Mass % (w/w)</h3>
+                        <h3 data-i18n="conc.mass_percent">Mass % (w/w)</h3>
                         <div class="formula-box"><code>% = (w_solute/w_total)×100</code></div>
-                        <p>Mass of solute in 100g solution.</p>
+                        <p data-i18n="conc.mass_percent_desc">Mass of solute in 100g solution.</p>
                     </div>
                     <div class="conc-card">
-                        <h3>Volume % (v/v)</h3>
+                        <h3 data-i18n="conc.vol_percent">Volume % (v/v)</h3>
                         <div class="formula-box"><code>% = (v_solute/v_total)×100</code></div>
-                        <p>Volume of solute in 100mL solution.</p>
+                        <p data-i18n="conc.vol_percent_desc">Volume of solute in 100mL solution.</p>
                     </div>
                     <div class="conc-card">
-                        <h3>Mass/Vol % (w/v)</h3>
+                        <h3 data-i18n="conc.mass_vol_percent">Mass/Vol % (w/v)</h3>
                         <div class="formula-box"><code>% = (w_solute/v_total)×100</code></div>
-                        <p>Grams of solute in 100mL solution.</p>
+                        <p data-i18n="conc.mass_vol_percent_desc">Grams of solute in 100mL solution.</p>
                     </div>
                     <div class="conc-card">
-                        <h3>PPM</h3>
+                        <h3 data-i18n="conc.ppm">PPM</h3>
                         <div class="formula-box"><code>ppm = (w_solute/w_total)×10⁶</code></div>
-                        <p>Parts per million. For pollutants.</p>
+                        <p data-i18n="conc.ppm_desc">Parts per million. For pollutants.</p>
                     </div>
                     <div class="conc-card">
-                        <h3>Normality (N)</h3>
+                        <h3 data-i18n="conc.normality">Normality (N)</h3>
                         <div class="formula-box"><code>N = n_factor × M</code></div>
-                        <p>Gram equivalents per Liter.</p>
+                        <p data-i18n="conc.normality_desc">Gram equivalents per Liter.</p>
                     </div>
                 </div>
             </div>
@@ -255,12 +270,13 @@
             <div class="container">
                 <div class="section-header">
                     <span class="section-number">04</span>
-                    <h2 class="section-title">Raoult's Law</h2>
+                    <h2 class="section-title" data-i18n="raoult.title">Raoult's Law</h2>
                 </div>
                 <div class="raoult-wrapper">
                     <div class="law-card glass-card">
-                        <h3>For Volatile Liquids</h3>
-                        <p>Partial vapor pressure of each component is directly proportional to its mole fraction.</p>
+                        <h3 data-i18n="raoult.volatile">For Volatile Liquids</h3>
+                        <p data-i18n="raoult.desc">Partial vapor pressure of each component is directly proportional to
+                            its mole fraction.</p>
                         <div class="formula-highlight">
                             <code>p_total = p°_A + (p°_B - p°_A)χ_B</code>
                         </div>
@@ -274,28 +290,28 @@
             <div class="container">
                 <div class="section-header">
                     <span class="section-number">05</span>
-                    <h2 class="section-title">Ideal vs Non-Ideal</h2>
+                    <h2 class="section-title" data-i18n="ideal.title">Ideal vs Non-Ideal</h2>
                 </div>
                 <div class="comparison-table-wrapper glass-card">
                     <table class="comparison-table">
                         <thead>
                             <tr>
-                                <th>Property</th>
-                                <th>Ideal Solution</th>
-                                <th>Positive Deviation</th>
-                                <th>Negative Deviation</th>
+                                <th data-i18n="ideal.property">Property</th>
+                                <th data-i18n="ideal.ideal_sol">Ideal Solution</th>
+                                <th data-i18n="ideal.pos_dev">Positive Deviation</th>
+                                <th data-i18n="ideal.neg_dev">Negative Deviation</th>
                             </tr>
                         </thead>
                         <tbody>
                             <tr>
-                                <td><strong>Interactions</strong></td>
+                                <td data-i18n="ideal.interactions"><strong>Interactions</strong></td>
                                 <td>A-B ≈ A-A ≈ B-B</td>
                                 <td>A-B < A-A, B-B</td>
                                 <td>A-B > A-A, B-B</td>
                             </tr>
                             <tr>
                                 <td><strong>Raoult's Law</strong></td>
-                                <td>Obeys</td>
+                                <td data-i18n="ideal.obeys">Obeys</td>
                                 <td>P_total > P_calc</td>
                                 <td>P_total < P_calc</td>
                             </tr>
@@ -312,7 +328,7 @@
                                 <td>Negative (-ve)</td>
                             </tr>
                             <tr>
-                                <td><strong>Examples</strong></td>
+                                <td data-i18n="table.examples"><strong>Examples</strong></td>
                                 <td>Benzene + Toluene</td>
                                 <td>Ethanol + Acetone</td>
                                 <td>Chloroform + Acetone</td>
@@ -328,20 +344,22 @@
             <div class="container">
                 <div class="section-header">
                     <span class="section-number">06</span>
-                    <h2 class="section-title">Azeotropes</h2>
-                    <p class="section-intro">Constant Boiling Mixtures</p>
+                    <h2 class="section-title" data-i18n="azeotropes.title">Azeotropes</h2>
+                    <p class="section-intro" data-i18n="azeotropes.intro">Constant Boiling Mixtures</p>
                 </div>
                 <div class="azeotrope-grid">
                     <div class="azeotrope-card min-boiling">
-                        <h3>Minimum Boiling Azeotrope</h3>
-                        <p>Shows large <strong>positive deviation</strong> from Raoult's law.</p>
+                        <h3 data-i18n="azeotropes.min_boiling">Minimum Boiling Azeotrope</h3>
+                        <p data-i18n="azeotropes.min_boiling_desc">Shows large <strong>positive deviation</strong> from
+                            Raoult's law.</p>
                         <div class="example-box">
                             <span>Example:</span> Ethanol (95%) + Water
                         </div>
                     </div>
                     <div class="azeotrope-card max-boiling">
-                        <h3>Maximum Boiling Azeotrope</h3>
-                        <p>Shows large <strong>negative deviation</strong> from Raoult's law.</p>
+                        <h3 data-i18n="azeotropes.max_boiling">Maximum Boiling Azeotrope</h3>
+                        <p data-i18n="azeotropes.max_boiling_desc">Shows large <strong>negative deviation</strong> from
+                            Raoult's law.</p>
                         <div class="example-box">
                             <span>Example:</span> HNO₃ (68%) + Water
                         </div>
@@ -355,36 +373,39 @@
             <div class="container">
                 <div class="section-header">
                     <span class="section-number">07</span>
-                    <h2 class="section-title">Colligative Properties</h2>
+                    <h2 class="section-title" data-i18n="colligative.title">Colligative Properties</h2>
                 </div>
                 <div class="colligative-grid">
                     <div class="property-card">
                         <div class="icon">📉</div>
-                        <h3>RLVP</h3>
-                        <p>Relative Lowering of Vapor Pressure</p>
+                        <h3 data-i18n="colligative.rlvp">RLVP</h3>
+                        <p data-i18n="colligative.rlvp_desc">Relative Lowering of Vapor Pressure</p>
                         <div class="formula-box"><code>(p° - p) / p° = χ_solute</code></div>
                     </div>
                     <div class="property-card">
                         <div class="icon">🔥</div>
-                        <h3>Elevation in B.P.</h3>
-                        <p>Ebullioscopy</p>
+                        <h3 data-i18n="colligative.elevation">Elevation in B.P.</h3>
+                        <p data-i18n="colligative.ebullioscopy">Ebullioscopy</p>
                         <div class="formula-box"><code>ΔT_b = K_b × m</code></div>
                     </div>
                     <div class="property-card">
                         <div class="icon">❄️</div>
-                        <h3>Depression in F.P.</h3>
-                        <p>Cryoscopy</p>
+                        <h3 data-i18n="colligative.depression">Depression in F.P.</h3>
+                        <p data-i18n="colligative.cryoscopy">Cryoscopy</p>
                         <div class="formula-box"><code>ΔT_f = K_f × m</code></div>
                     </div>
                     <div class="property-card">
                         <div class="icon">🔄</div>
-                        <h3>Osmotic Pressure</h3>
-                        <p>Osmosis: Solvent flows dilute → conc.</p>
+                        <h3 data-i18n="colligative.osmotic">Osmotic Pressure</h3>
+                        <p data-i18n="colligative.osmosis_desc">Osmosis: Solvent flows dilute → conc.</p>
                         <div class="formula-box"><code>π = CRT</code></div>
                         <ul class="feature-list" style="margin-top: 1rem; font-size: 0.9rem;">
-                            <li><strong>Isotonic:</strong> Same π</li>
-                            <li><strong>Hypertonic:</strong> Higher π</li>
-                            <li><strong>Hypotonic:</strong> Lower π</li>
+                            <li><strong data-i18n="colligative.isotonic">Isotonic:</strong> <span
+                                    data-i18n="colligative.isotonic_desc">Same π</span></li>
+                            <li><strong data-i18n="colligative.hypertonic">Hypertonic:</strong> <span
+                                    data-i18n="colligative.hypertonic_desc">Higher π</span></li>
+                            <li><strong data-i18n="colligative.hypotonic">Hypotonic:</strong> <span
+                                    data-i18n="colligative.hypotonic_desc">Lower π</span></li>
                         </ul>
                     </div>
                 </div>
@@ -396,12 +417,12 @@
             <div class="container">
                 <div class="section-header">
                     <span class="section-number">08</span>
-                    <h2 class="section-title">Abnormal Molar Mass</h2>
-                    <p class="section-intro">Van't Hoff Factor (i)</p>
+                    <h2 class="section-title" data-i18n="abnormal.title">Abnormal Molar Mass</h2>
+                    <p class="section-intro" data-i18n="abnormal.intro">Van't Hoff Factor (i)</p>
                 </div>
                 <div class="abnormal-content">
                     <div class="factor-card glass-card">
-                        <h3>Van't Hoff Factor (i)</h3>
+                        <h3 data-i18n="abnormal.vant_hoff">Van't Hoff Factor (i)</h3>
                         <div class="formula-box">
                             <code>i = Normal Molar Mass / Abnormal Molar Mass</code>
                         </div>
@@ -411,26 +432,26 @@
                     </div>
                     <div class="cases-grid">
                         <div class="case-item">
-                            <h4>Association</h4>
-                            <p>Molecules join together (dimerize).</p>
+                            <h4 data-i18n="abnormal.association">Association</h4>
+                            <p data-i18n="abnormal.association_desc">Molecules join together (dimerize).</p>
                             <span class="result">i < 1</span>
                                     <small>e.g., Benzoic acid in benzene</small>
                         </div>
                         <div class="case-item">
-                            <h4>Dissociation</h4>
-                            <p>Molecules break into ions.</p>
+                            <h4 data-i18n="abnormal.dissociation">Dissociation</h4>
+                            <p data-i18n="abnormal.dissociation_desc">Molecules break into ions.</p>
                             <span class="result">i > 1</span>
                             <small>e.g., NaCl, KCl</small>
                         </div>
                         <div class="case-item">
-                            <h4>No Change</h4>
-                            <p>Neither associate nor dissociate.</p>
+                            <h4 data-i18n="abnormal.no_change">No Change</h4>
+                            <p data-i18n="abnormal.no_change_desc">Neither associate nor dissociate.</p>
                             <span class="result">i = 1</span>
                             <small>e.g., Glucose, Urea</small>
                         </div>
                     </div>
                     <div class="modified-formulas">
-                        <h3>Modified Equations</h3>
+                        <h3 data-i18n="abnormal.modified">Modified Equations</h3>
                         <div class="equations-list">
                             <code>ΔT_b = i × K_b × m</code>
                             <code>ΔT_f = i × K_f × m</code>
@@ -446,23 +467,23 @@
             <div class="container">
                 <div class="section-header">
                     <span class="section-number">09</span>
-                    <h2 class="section-title">Formula Cheatsheet</h2>
+                    <h2 class="section-title" data-i18n="formulas.title">Formula Cheatsheet</h2>
                 </div>
                 <div class="formulas-grid">
                     <div class="formula-category glass-card">
-                        <h3>Dilute Solutions</h3>
+                        <h3 data-i18n="formulas.dilute">Dilute Solutions</h3>
                         <div class="formula-box"><code>χ_solute ≈ n_solute / n_solvent</code></div>
                     </div>
                     <div class="formula-category glass-card">
-                        <h3>Molarity to Molality</h3>
+                        <h3 data-i18n="formulas.m_to_m">Molarity to Molality</h3>
                         <div class="formula-box"><code>m = (1000 × M) / (1000 × d - M × M_solute)</code></div>
                     </div>
                     <div class="formula-category glass-card">
-                        <h3>Osmotic Pressure</h3>
+                        <h3 data-i18n="colligative.osmotic">Osmotic Pressure</h3>
                         <div class="formula-box"><code>π = CRT = (nRT)/V</code></div>
                     </div>
                     <div class="formula-category glass-card">
-                        <h3>Freezing/Boiling</h3>
+                        <h3 data-i18n="formulas.freezing_boiling">Freezing/Boiling</h3>
                         <div class="formula-box"><code>ΔT_f = K_f × m</code></div>
                         <div class="formula-box"><code>ΔT_b = K_b × m</code></div>
                     </div>
@@ -475,24 +496,24 @@
             <div class="container">
                 <div class="section-header">
                     <span class="section-number">10</span>
-                    <h2 class="section-title">Sample Questions</h2>
+                    <h2 class="section-title" data-i18n="questions.title">Sample Questions</h2>
                 </div>
                 <div class="questions-grid content-grid">
                     <div class="question-card glass-card">
-                        <h4>Q: Why does adding salt raise boiling point?</h4>
-                        <p>A: Lower vapour pressure → liquid needs higher temperature to boil.</p>
+                        <h4 data-i18n="q1.q">Q: Why does adding salt raise boiling point?</h4>
+                        <p data-i18n="q1.a">A: Lower vapour pressure → liquid needs higher temperature to boil.</p>
                     </div>
                     <div class="question-card glass-card">
-                        <h4>Q: Why does water freeze at lower temp when sugar is added?</h4>
-                        <p>A: Freezing point depression due to solute particles.</p>
+                        <h4 data-i18n="q2.q">Q: Why does water freeze at lower temp when sugar is added?</h4>
+                        <p data-i18n="q2.a">A: Freezing point depression due to solute particles.</p>
                     </div>
                     <div class="question-card glass-card">
-                        <h4>Q: Why cold drinks become flat when warm?</h4>
-                        <p>A: Gas solubility decreases with temperature.</p>
+                        <h4 data-i18n="q3.q">Q: Why cold drinks become flat when warm?</h4>
+                        <p data-i18n="q3.a">A: Gas solubility decreases with temperature.</p>
                     </div>
                     <div class="question-card glass-card">
-                        <h4>Q: Define isotonic solutions.</h4>
-                        <p>A: Solutions with same osmotic pressure.</p>
+                        <h4 data-i18n="q4.q">Q: Define isotonic solutions.</h4>
+                        <p data-i18n="q4.a">A: Solutions with same osmotic pressure.</p>
                     </div>
                 </div>
             </div>
@@ -503,21 +524,33 @@
             <div class="container">
                 <div class="section-header">
                     <span class="section-number">11</span>
-                    <h2 class="section-title">Quick Revision</h2>
+                    <h2 class="section-title" data-i18n="summary.title">Quick Revision</h2>
                 </div>
                 <div class="summary-card glass-card">
                     <ul class="feature-list">
-                        <li><strong>Solutions:</strong> Homogeneous mixtures of solute + solvent.</li>
-                        <li><strong>Concentration:</strong> Expressed in M, m, χ, %, ppm.</li>
-                        <li><strong>Solubility:</strong> Solids ↑ with Temp; Gases ↓ with Temp.</li>
-                        <li><strong>Henry’s Law:</strong> p = K_H × x (Gas solubility).</li>
-                        <li><strong>Raoult’s Law:</strong> p_total = p_A + p_B (Ideal solutions).</li>
-                        <li><strong>Deviations:</strong> Positive (weaker attraction), Negative (stronger attraction).
+                        <li><strong data-i18n="summary.solutions">Solutions:</strong> <span
+                                data-i18n="summary.solutions_desc">Homogeneous mixtures of solute + solvent.</span></li>
+                        <li><strong data-i18n="summary.conc">Concentration:</strong> <span
+                                data-i18n="summary.conc_desc">Expressed in M, m, χ, %, ppm.</span></li>
+                        <li><strong data-i18n="summary.solubility">Solubility:</strong> <span
+                                data-i18n="summary.solubility_desc">Solids ↑ with Temp; Gases ↓ with Temp.</span></li>
+                        <li><strong data-i18n="summary.henry">Henry’s Law:</strong> <span
+                                data-i18n="summary.henry_desc">p = K_H × x (Gas solubility).</span></li>
+                        <li><strong data-i18n="summary.raoult">Raoult’s Law:</strong> <span
+                                data-i18n="summary.raoult_desc">p_total = p_A + p_B (Ideal solutions).</span></li>
+                        <li><strong data-i18n="summary.deviations">Deviations:</strong> <span
+                                data-i18n="summary.deviations_desc">Positive (weaker attraction), Negative (stronger
+                                attraction).</span>
                         </li>
-                        <li><strong>Azeotropes:</strong> Constant boiling mixtures (Min/Max boiling).</li>
-                        <li><strong>Colligative Properties:</strong> Depend on number of particles (RLVP, ΔTb, ΔTf, π).
+                        <li><strong data-i18n="summary.azeotropes">Azeotropes:</strong> <span
+                                data-i18n="summary.azeotropes_desc">Constant boiling mixtures (Min/Max boiling).</span>
                         </li>
-                        <li><strong>Van’t Hoff Factor (i):</strong> Corrects for dissociation/association.</li>
+                        <li><strong data-i18n="summary.colligative">Colligative Properties:</strong> <span
+                                data-i18n="summary.colligative_desc">Depend on number of particles (RLVP, ΔTb, ΔTf,
+                                π).</span>
+                        </li>
+                        <li><strong data-i18n="summary.vant_hoff">Van’t Hoff Factor (i):</strong> <span
+                                data-i18n="summary.vant_hoff_desc">Corrects for dissociation/association.</span></li>
                     </ul>
                 </div>
             </div>
@@ -528,23 +561,25 @@
             <div class="container">
                 <div class="footer-content">
                     <div class="footer-brand">
-                        <h3>Solutions</h3>
-                        <p>Class 12th Chemistry Chapter 2</p>
+                        <h3 data-i18n="footer.brand">Solutions</h3>
+                        <p data-i18n="footer.desc">Class 12th Chemistry Chapter 2</p>
                     </div>
                     <div class="footer-links">
-                        <a href="#solubility">Solubility</a>
-                        <a href="#raoult">Raoult's Law</a>
-                        <a href="#colligative">Colligative</a>
-                        <a href="#formulas">Formulas</a>
+                        <a href="#solubility" data-i18n="nav.solubility">Solubility</a>
+                        <a href="#raoult" data-i18n="nav.raoult">Raoult's Law</a>
+                        <a href="#colligative" data-i18n="nav.colligative">Colligative</a>
+                        <a href="#formulas" data-i18n="nav.formulas">Formulas</a>
                     </div>
                 </div>
                 <div class="footer-bottom">
-                    <p>&copy; 2025 Chemistry Guide. Crafted with 🧪 & 💻 By Arvindra Rajput.</p>
+                    <p data-i18n="footer.copyright">&copy; 2025 Chemistry Guide. Crafted with 🧪 & 💻 By Arvindra
+                        Rajput.</p>
                 </div>
             </div>
         </footer>
     </main>
 
+    <script src="translations.js"></script>
     <script src="script.js"></script>
 </body>
 

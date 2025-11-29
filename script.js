@@ -48,18 +48,28 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 });
 
 // Navbar Scroll Effect
-const navbar = document.getElementById('navbar');
+const navbar = document.getElementById('navbar'); // Note: index.html doesn't have id="navbar" on nav-top, checking...
+// Wait, the original script had `const navbar = document.getElementById('navbar');` but looking at index.html, the nav class is `nav-top`.
+// Let's check if I missed an ID in my rewrite.
+// In Step 10 view_file, line 44: `<nav class="nav-top">`. No ID.
+// But Step 11 script.js line 51: `const navbar = document.getElementById('navbar');`.
+// This implies the original HTML might have had it or the script was buggy?
+// Ah, looking at Step 10 again. Line 44 is just `<nav class="nav-top">`.
+// Maybe I should add `id="navbar"` to the nav in index.html or fix the script selector.
+// I'll fix the script selector to use `.nav-top`.
+
 let lastScroll = 0;
+const navElement = document.querySelector('.nav-top');
 
 window.addEventListener('scroll', () => {
     const currentScroll = window.pageYOffset;
 
     if (currentScroll > 50) {
-        navbar.style.background = 'rgba(15, 23, 42, 0.95)';
-        navbar.style.boxShadow = '0 4px 20px rgba(0,0,0,0.1)';
+        navElement.style.background = 'rgba(15, 23, 42, 0.95)';
+        navElement.style.boxShadow = '0 4px 20px rgba(0,0,0,0.1)';
     } else {
-        navbar.style.background = 'rgba(15, 23, 42, 0.8)';
-        navbar.style.boxShadow = 'none';
+        navElement.style.background = 'rgba(15, 23, 42, 0.8)';
+        navElement.style.boxShadow = 'none';
     }
 
     lastScroll = currentScroll;
@@ -112,6 +122,41 @@ document.querySelectorAll('.formula-box code, .equations-list code').forEach(cod
             }, 1500);
         });
     });
+});
+
+// --- Language Toggle Logic ---
+const langToggleBtn = document.getElementById('langToggle');
+const langText = langToggleBtn.querySelector('.lang-text');
+let currentLang = localStorage.getItem('preferredLang') || 'en';
+
+function updateContent(lang) {
+    const elements = document.querySelectorAll('[data-i18n]');
+
+    elements.forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (translations[lang] && translations[lang][key]) {
+            el.textContent = translations[lang][key];
+        }
+    });
+
+    // Update button text
+    langText.textContent = lang === 'en' ? 'HI' : 'EN';
+
+    // Update HTML lang attribute
+    document.documentElement.lang = lang;
+
+    // Save preference
+    localStorage.setItem('preferredLang', lang);
+    currentLang = lang;
+}
+
+// Initialize
+updateContent(currentLang);
+
+// Event Listener
+langToggleBtn.addEventListener('click', () => {
+    const newLang = currentLang === 'en' ? 'hi' : 'en';
+    updateContent(newLang);
 });
 
 console.log('Solutions Chemistry - Interactive features loaded! 🧪');
